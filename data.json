@@ -1,14 +1,14 @@
 {
   "search_metadata": {
-    "id": "6b0be2cf1aef707ef6653e07",
+    "id": "6b0d4496261adf6bc7619c36",
     "status": "Success",
-    "json_endpoint": "https://serpapi.com/searches/3Q-Wvs0fShBjOs2_RvEgsR1_CYH6QIoLJP-Brmx1JoI/6b0be2cf1aef707ef6653e07.json",
-    "markdown_endpoint": "https://serpapi.com/searches/3Q-Wvs0fShBjOs2_RvEgsR1_CYH6QIoLJP-Brmx1JoI/6b0be2cf1aef707ef6653e07.md",
-    "created_at": "2026-11-29 08:31:11 UTC",
-    "processed_at": "2026-11-29 08:31:11 UTC",
+    "json_endpoint": "https://serpapi.com/searches/Oq5Fz-fwMJ-vi2PzeABIwf3XNTJ0YBNPDzs4Z8UG10k/6b0d4496261adf6bc7619c36.json",
+    "markdown_endpoint": "https://serpapi.com/searches/Oq5Fz-fwMJ-vi2PzeABIwf3XNTJ0YBNPDzs4Z8UG10k/6b0d4496261adf6bc7619c36.md",
+    "created_at": "2026-11-30 09:40:38 UTC",
+    "processed_at": "2026-11-30 09:40:38 UTC",
     "google_scholar_author_url": "https://scholar.google.com/citations?user=dRFYT7EAAAAJ&hl=en",
-    "raw_html_file": "https://serpapi.com/searches/3Q-Wvs0fShBjOs2_RvEgsR1_CYH6QIoLJP-Brmx1JoI/6b0be2cf1aef707ef6653e07.html",
-    "total_time_taken": 0.37
+    "raw_html_file": "https://serpapi.com/searches/Oq5Fz-fwMJ-vi2PzeABIwf3XNTJ0YBNPDzs4Z8UG10k/6b0d4496261adf6bc7619c36.html",
+    "total_time_taken": 1.92
   },
   "search_parameters": {
     "engine": "google_scholar_author",
@@ -164,7 +164,7 @@
       "authors": "R Irawati",
       "publication": "Jurnal Ilmiah Bisnis dan Ekonomi Asia 12 (1), 74-84, 2018",
       "cited_by": {
-        "value": 180,
+        "value": 181,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16327503241928996900",
         "serpapi_link": "https://serpapi.com/search.json?cites=16327503241928996900&engine=google_scholar&hl=en",
         "cites_id": "16327503241928996900"
@@ -358,19 +358,19 @@
       },
       {
         "year": 2017,
-        "citations": 133
+        "citations": 134
       },
       {
         "year": 2018,
-        "citations": 226
+        "citations": 225
       },
       {
         "year": 2019,
-        "citations": 437
+        "citations": 436
       },
       {
         "year": 2020,
-        "citations": 611
+        "citations": 610
       },
       {
         "year": 2021,
@@ -378,15 +378,15 @@
       },
       {
         "year": 2022,
-        "citations": 1241
+        "citations": 1242
       },
       {
         "year": 2023,
-        "citations": 1513
+        "citations": 1512
       },
       {
         "year": 2024,
-        "citations": 1229
+        "citations": 1228
       },
       {
         "year": 2025,
@@ -394,7 +394,7 @@
       },
       {
         "year": 2026,
-        "citations": 733
+        "citations": 734
       }
     ]
   },
