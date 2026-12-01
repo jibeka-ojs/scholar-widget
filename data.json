@@ -1,14 +1,14 @@
 {
   "search_metadata": {
-    "id": "6b0d4496261adf6bc7619c36",
+    "id": "6b0effe3eb46ef081ac70e91",
     "status": "Success",
-    "json_endpoint": "https://serpapi.com/searches/Oq5Fz-fwMJ-vi2PzeABIwf3XNTJ0YBNPDzs4Z8UG10k/6b0d4496261adf6bc7619c36.json",
-    "markdown_endpoint": "https://serpapi.com/searches/Oq5Fz-fwMJ-vi2PzeABIwf3XNTJ0YBNPDzs4Z8UG10k/6b0d4496261adf6bc7619c36.md",
-    "created_at": "2026-11-30 09:40:38 UTC",
-    "processed_at": "2026-11-30 09:40:38 UTC",
+    "json_endpoint": "https://serpapi.com/searches/ktlhZ4gxu84onbkmx1Z4bZaD73NJOLb9ohUz1Xx52Hw/6b0effe3eb46ef081ac70e91.json",
+    "markdown_endpoint": "https://serpapi.com/searches/ktlhZ4gxu84onbkmx1Z4bZaD73NJOLb9ohUz1Xx52Hw/6b0effe3eb46ef081ac70e91.md",
+    "created_at": "2026-12-01 17:12:03 UTC",
+    "processed_at": "2026-12-01 17:12:03 UTC",
     "google_scholar_author_url": "https://scholar.google.com/citations?user=dRFYT7EAAAAJ&hl=en",
-    "raw_html_file": "https://serpapi.com/searches/Oq5Fz-fwMJ-vi2PzeABIwf3XNTJ0YBNPDzs4Z8UG10k/6b0d4496261adf6bc7619c36.html",
-    "total_time_taken": 1.92
+    "raw_html_file": "https://serpapi.com/searches/ktlhZ4gxu84onbkmx1Z4bZaD73NJOLb9ohUz1Xx52Hw/6b0effe3eb46ef081ac70e91.html",
+    "total_time_taken": 0.69
   },
   "search_parameters": {
     "engine": "google_scholar_author",
@@ -52,7 +52,7 @@
       "authors": "T Pradiani",
       "publication": "Jurnal Ilmiah Bisnis dan Ekonomi Asia 11 (2), 46-53, 2017",
       "cited_by": {
-        "value": 1167,
+        "value": 1168,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12465655679619943455",
         "serpapi_link": "https://serpapi.com/search.json?cites=12465655679619943455&engine=google_scholar&hl=en",
         "cites_id": "12465655679619943455"
@@ -108,7 +108,7 @@
       "authors": "A Isvandiari, B Al Idris",
       "publication": "Jurnal Ilmiah Bisnis dan Ekonomi Asia 12 (1), 17-22, 2018",
       "cited_by": {
-        "value": 248,
+        "value": 249,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5813500040503885975",
         "serpapi_link": "https://serpapi.com/search.json?cites=5813500040503885975&engine=google_scholar&hl=en",
         "cites_id": "5813500040503885975"
@@ -206,7 +206,7 @@
       "authors": "PG Sina",
       "publication": "Jurnal JIBEKA 8 (1), 54-59, 2014",
       "cited_by": {
-        "value": 154,
+        "value": 155,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9801215156894747969",
         "serpapi_link": "https://serpapi.com/search.json?cites=9801215156894747969&engine=google_scholar&hl=en",
         "cites_id": "9801215156894747969"
@@ -330,8 +330,8 @@
     "table": [
       {
         "citations": {
-          "all": 8404,
-          "since_2021": 6699
+          "all": 8413,
+          "since_2021": 6709
         }
       },
       {
@@ -358,7 +358,7 @@
       },
       {
         "year": 2017,
-        "citations": 134
+        "citations": 133
       },
       {
         "year": 2018,
@@ -366,7 +366,7 @@
       },
       {
         "year": 2019,
-        "citations": 436
+        "citations": 437
       },
       {
         "year": 2020,
@@ -374,7 +374,7 @@
       },
       {
         "year": 2021,
-        "citations": 854
+        "citations": 855
       },
       {
         "year": 2022,
@@ -386,7 +386,7 @@
       },
       {
         "year": 2024,
-        "citations": 1228
+        "citations": 1230
       },
       {
         "year": 2025,
@@ -394,7 +394,7 @@
       },
       {
         "year": 2026,
-        "citations": 734
+        "citations": 741
       }
     ]
   },
