@@ -1,14 +1,14 @@
 {
   "search_metadata": {
-    "id": "6b0effe3eb46ef081ac70e91",
+    "id": "6b109ce857be58a40f70f51e",
     "status": "Success",
-    "json_endpoint": "https://serpapi.com/searches/ktlhZ4gxu84onbkmx1Z4bZaD73NJOLb9ohUz1Xx52Hw/6b0effe3eb46ef081ac70e91.json",
-    "markdown_endpoint": "https://serpapi.com/searches/ktlhZ4gxu84onbkmx1Z4bZaD73NJOLb9ohUz1Xx52Hw/6b0effe3eb46ef081ac70e91.md",
-    "created_at": "2026-12-01 17:12:03 UTC",
-    "processed_at": "2026-12-01 17:12:03 UTC",
+    "json_endpoint": "https://serpapi.com/searches/nWduHQf56QXyWeLGVgJ4O6e15ge6op8LJg3mgUXo2VY/6b109ce857be58a40f70f51e.json",
+    "markdown_endpoint": "https://serpapi.com/searches/nWduHQf56QXyWeLGVgJ4O6e15ge6op8LJg3mgUXo2VY/6b109ce857be58a40f70f51e.md",
+    "created_at": "2026-12-02 22:34:16 UTC",
+    "processed_at": "2026-12-02 22:34:16 UTC",
     "google_scholar_author_url": "https://scholar.google.com/citations?user=dRFYT7EAAAAJ&hl=en",
-    "raw_html_file": "https://serpapi.com/searches/ktlhZ4gxu84onbkmx1Z4bZaD73NJOLb9ohUz1Xx52Hw/6b0effe3eb46ef081ac70e91.html",
-    "total_time_taken": 0.69
+    "raw_html_file": "https://serpapi.com/searches/nWduHQf56QXyWeLGVgJ4O6e15ge6op8LJg3mgUXo2VY/6b109ce857be58a40f70f51e.html",
+    "total_time_taken": 0.87
   },
   "search_parameters": {
     "engine": "google_scholar_author",
@@ -66,7 +66,7 @@
       "authors": "H Sidanti",
       "publication": "Jurnal Jibeka 9 (1), 44-53, 2015",
       "cited_by": {
-        "value": 530,
+        "value": 531,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3437371042940607034",
         "serpapi_link": "https://serpapi.com/search.json?cites=3437371042940607034&engine=google_scholar&hl=en",
         "cites_id": "3437371042940607034"
@@ -290,7 +290,7 @@
       "authors": "R Robiyanto, I Nafiah, H Harijono, K Inggarwati",
       "publication": "Jurnal Ilmiah Bisnis Dan Ekonomi Asia 14 (1), 46-57, 2020",
       "cited_by": {
-        "value": 115,
+        "value": 116,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2353733042313564197",
         "serpapi_link": "https://serpapi.com/search.json?cites=2353733042313564197&engine=google_scholar&hl=en",
         "cites_id": "2353733042313564197"
@@ -304,7 +304,7 @@
       "authors": "YT Fahma, ND Setyaningsih",
       "publication": "Jurnal Ilmiah Bisnis Dan Ekonomi Asia 15 (2), 200-216, 2021",
       "cited_by": {
-        "value": 110,
+        "value": 111,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14787293798724750525",
         "serpapi_link": "https://serpapi.com/search.json?cites=14787293798724750525&engine=google_scholar&hl=en",
         "cites_id": "14787293798724750525"
@@ -330,8 +330,8 @@
     "table": [
       {
         "citations": {
-          "all": 8413,
-          "since_2021": 6709
+          "all": 8420,
+          "since_2021": 6712
         }
       },
       {
@@ -362,7 +362,7 @@
       },
       {
         "year": 2018,
-        "citations": 225
+        "citations": 226
       },
       {
         "year": 2019,
@@ -370,11 +370,11 @@
       },
       {
         "year": 2020,
-        "citations": 610
+        "citations": 611
       },
       {
         "year": 2021,
-        "citations": 855
+        "citations": 854
       },
       {
         "year": 2022,
@@ -382,7 +382,7 @@
       },
       {
         "year": 2023,
-        "citations": 1512
+        "citations": 1510
       },
       {
         "year": 2024,
@@ -390,11 +390,11 @@
       },
       {
         "year": 2025,
-        "citations": 1106
+        "citations": 1107
       },
       {
         "year": 2026,
-        "citations": 741
+        "citations": 746
       }
     ]
   },
