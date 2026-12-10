@@ -1,14 +1,14 @@
 {
   "search_metadata": {
-    "id": "6b194a28bccefc7ee3b9c88c",
+    "id": "6b1ac14d6114bd936526e6af",
     "status": "Success",
-    "json_endpoint": "https://serpapi.com/searches/3bdPYA5seK8nCYFMK4HX_edY_gpX1YL1NHzG7CH1vto/6b194a28bccefc7ee3b9c88c.json",
-    "markdown_endpoint": "https://serpapi.com/searches/3bdPYA5seK8nCYFMK4HX_edY_gpX1YL1NHzG7CH1vto/6b194a28bccefc7ee3b9c88c.md",
-    "created_at": "2026-12-09 12:31:36 UTC",
-    "processed_at": "2026-12-09 12:31:36 UTC",
+    "json_endpoint": "https://serpapi.com/searches/4Vg8XvE2omOwp4pgKncSUh6hJP0l6IPLegR6tPzl-fI/6b1ac14d6114bd936526e6af.json",
+    "markdown_endpoint": "https://serpapi.com/searches/4Vg8XvE2omOwp4pgKncSUh6hJP0l6IPLegR6tPzl-fI/6b1ac14d6114bd936526e6af.md",
+    "created_at": "2026-12-10 15:12:13 UTC",
+    "processed_at": "2026-12-10 15:12:13 UTC",
     "google_scholar_author_url": "https://scholar.google.com/citations?user=dRFYT7EAAAAJ&hl=en",
-    "raw_html_file": "https://serpapi.com/searches/3bdPYA5seK8nCYFMK4HX_edY_gpX1YL1NHzG7CH1vto/6b194a28bccefc7ee3b9c88c.html",
-    "total_time_taken": 3.81
+    "raw_html_file": "https://serpapi.com/searches/4Vg8XvE2omOwp4pgKncSUh6hJP0l6IPLegR6tPzl-fI/6b1ac14d6114bd936526e6af.html",
+    "total_time_taken": 2.37
   },
   "search_parameters": {
     "engine": "google_scholar_author",
@@ -94,7 +94,7 @@
       "authors": "N Zuhdiyaty, D Kaluge",
       "publication": "Jurnal Ilmiah Bisnis dan Ekonomi Asia 11 (2), 27-31, 2017",
       "cited_by": {
-        "value": 272,
+        "value": 271,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16485183269252268409,9484283313629547562",
         "serpapi_link": "https://serpapi.com/search.json?cites=16485183269252268409%2C9484283313629547562&engine=google_scholar&hl=en",
         "cites_id": "16485183269252268409,9484283313629547562"
@@ -164,7 +164,7 @@
       "authors": "R Irawati",
       "publication": "Jurnal Ilmiah Bisnis dan Ekonomi Asia 12 (1), 74-84, 2018",
       "cited_by": {
-        "value": 182,
+        "value": 181,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16327503241928996900",
         "serpapi_link": "https://serpapi.com/search.json?cites=16327503241928996900&engine=google_scholar&hl=en",
         "cites_id": "16327503241928996900"
@@ -304,7 +304,7 @@
       "authors": "YT Fahma, ND Setyaningsih",
       "publication": "Jurnal Ilmiah Bisnis Dan Ekonomi Asia 15 (2), 200-216, 2021",
       "cited_by": {
-        "value": 112,
+        "value": 113,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14787293798724750525",
         "serpapi_link": "https://serpapi.com/search.json?cites=14787293798724750525&engine=google_scholar&hl=en",
         "cites_id": "14787293798724750525"
@@ -330,8 +330,8 @@
     "table": [
       {
         "citations": {
-          "all": 8445,
-          "since_2021": 6737
+          "all": 8446,
+          "since_2021": 6738
         }
       },
       {
@@ -342,15 +342,15 @@
       },
       {
         "i10_index": {
-          "all": 120,
-          "since_2021": 103
+          "all": 121,
+          "since_2021": 104
         }
       }
     ],
     "graph": [
       {
         "year": 2015,
-        "citations": 38
+        "citations": 37
       },
       {
         "year": 2016,
@@ -362,11 +362,11 @@
       },
       {
         "year": 2018,
-        "citations": 226
+        "citations": 227
       },
       {
         "year": 2019,
-        "citations": 438
+        "citations": 437
       },
       {
         "year": 2020,
@@ -386,15 +386,15 @@
       },
       {
         "year": 2024,
-        "citations": 1229
+        "citations": 1228
       },
       {
         "year": 2025,
-        "citations": 1112
+        "citations": 1111
       },
       {
         "year": 2026,
-        "citations": 766
+        "citations": 769
       }
     ]
   },
