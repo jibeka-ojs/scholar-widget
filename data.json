@@ -1,14 +1,14 @@
 {
   "search_metadata": {
-    "id": "6b1c21536114bd4e1aa32c5e",
+    "id": "6b1d685c13181149104a6f4c",
     "status": "Success",
-    "json_endpoint": "https://serpapi.com/searches/hRNPLa4EbmfVyZP4SV12HgLrpCOEu1y3zEBudVPyt1Q/6b1c21536114bd4e1aa32c5e.json",
-    "markdown_endpoint": "https://serpapi.com/searches/hRNPLa4EbmfVyZP4SV12HgLrpCOEu1y3zEBudVPyt1Q/6b1c21536114bd4e1aa32c5e.md",
-    "created_at": "2026-12-11 16:14:11 UTC",
-    "processed_at": "2026-12-11 16:14:11 UTC",
+    "json_endpoint": "https://serpapi.com/searches/51Lh1gs1T5NwPXfp_lPBk2B_IaF9QVZReeyltLR9zMo/6b1d685c13181149104a6f4c.json",
+    "markdown_endpoint": "https://serpapi.com/searches/51Lh1gs1T5NwPXfp_lPBk2B_IaF9QVZReeyltLR9zMo/6b1d685c13181149104a6f4c.md",
+    "created_at": "2026-12-12 15:29:32 UTC",
+    "processed_at": "2026-12-12 15:29:32 UTC",
     "google_scholar_author_url": "https://scholar.google.com/citations?user=dRFYT7EAAAAJ&hl=en",
-    "raw_html_file": "https://serpapi.com/searches/hRNPLa4EbmfVyZP4SV12HgLrpCOEu1y3zEBudVPyt1Q/6b1c21536114bd4e1aa32c5e.html",
-    "total_time_taken": 2.94
+    "raw_html_file": "https://serpapi.com/searches/51Lh1gs1T5NwPXfp_lPBk2B_IaF9QVZReeyltLR9zMo/6b1d685c13181149104a6f4c.html",
+    "total_time_taken": 0.62
   },
   "search_parameters": {
     "engine": "google_scholar_author",
@@ -52,7 +52,7 @@
       "authors": "T Pradiani",
       "publication": "Jurnal Ilmiah Bisnis dan Ekonomi Asia 11 (2), 46-53, 2017",
       "cited_by": {
-        "value": 1170,
+        "value": 1172,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12465655679619943455",
         "serpapi_link": "https://serpapi.com/search.json?cites=12465655679619943455&engine=google_scholar&hl=en",
         "cites_id": "12465655679619943455"
@@ -66,7 +66,7 @@
       "authors": "H Sidanti",
       "publication": "Jurnal Jibeka 9 (1), 44-53, 2015",
       "cited_by": {
-        "value": 532,
+        "value": 533,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3437371042940607034",
         "serpapi_link": "https://serpapi.com/search.json?cites=3437371042940607034&engine=google_scholar&hl=en",
         "cites_id": "3437371042940607034"
@@ -108,7 +108,7 @@
       "authors": "A Isvandiari, B Al Idris",
       "publication": "Jurnal Ilmiah Bisnis dan Ekonomi Asia 12 (1), 17-22, 2018",
       "cited_by": {
-        "value": 248,
+        "value": 249,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5813500040503885975",
         "serpapi_link": "https://serpapi.com/search.json?cites=5813500040503885975&engine=google_scholar&hl=en",
         "cites_id": "5813500040503885975"
@@ -122,7 +122,7 @@
       "authors": "D Iskandar",
       "publication": "Jurnal Ilmiah Bisnis dan Ekonomi Asia 12 (1), 23-31, 2018",
       "cited_by": {
-        "value": 221,
+        "value": 222,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14340702042392412358",
         "serpapi_link": "https://serpapi.com/search.json?cites=14340702042392412358&engine=google_scholar&hl=en",
         "cites_id": "14340702042392412358"
@@ -164,7 +164,7 @@
       "authors": "R Irawati",
       "publication": "Jurnal Ilmiah Bisnis dan Ekonomi Asia 12 (1), 74-84, 2018",
       "cited_by": {
-        "value": 181,
+        "value": 182,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16327503241928996900",
         "serpapi_link": "https://serpapi.com/search.json?cites=16327503241928996900&engine=google_scholar&hl=en",
         "cites_id": "16327503241928996900"
@@ -330,8 +330,8 @@
     "table": [
       {
         "citations": {
-          "all": 8446,
-          "since_2021": 6738
+          "all": 8454,
+          "since_2021": 6746
         }
       },
       {
@@ -342,8 +342,8 @@
       },
       {
         "i10_index": {
-          "all": 121,
-          "since_2021": 104
+          "all": 120,
+          "since_2021": 103
         }
       }
     ],
@@ -386,7 +386,7 @@
       },
       {
         "year": 2024,
-        "citations": 1228
+        "citations": 1229
       },
       {
         "year": 2025,
@@ -394,7 +394,7 @@
       },
       {
         "year": 2026,
-        "citations": 769
+        "citations": 776
       }
     ]
   },
