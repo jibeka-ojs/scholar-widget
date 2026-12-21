@@ -1,14 +1,14 @@
 {
   "search_metadata": {
-    "id": "6b276ed21e04eebd7549315f",
+    "id": "6b28cef91ea4e9f55f933991",
     "status": "Success",
-    "json_endpoint": "https://serpapi.com/searches/jcfOVMjSlv_uFzrYau3IjugHzdnr1hQ55x6oT2pnJiM/6b276ed21e04eebd7549315f.json",
-    "markdown_endpoint": "https://serpapi.com/searches/jcfOVMjSlv_uFzrYau3IjugHzdnr1hQ55x6oT2pnJiM/6b276ed21e04eebd7549315f.md",
-    "created_at": "2026-12-20 05:59:46 UTC",
-    "processed_at": "2026-12-20 05:59:46 UTC",
+    "json_endpoint": "https://serpapi.com/searches/tC7wqzPRA9bVL0HmQdqodj8ciw3ilPybkoWm0hzzHfI/6b28cef91ea4e9f55f933991.json",
+    "markdown_endpoint": "https://serpapi.com/searches/tC7wqzPRA9bVL0HmQdqodj8ciw3ilPybkoWm0hzzHfI/6b28cef91ea4e9f55f933991.md",
+    "created_at": "2026-12-21 07:02:17 UTC",
+    "processed_at": "2026-12-21 07:02:17 UTC",
     "google_scholar_author_url": "https://scholar.google.com/citations?user=dRFYT7EAAAAJ&hl=en",
-    "raw_html_file": "https://serpapi.com/searches/jcfOVMjSlv_uFzrYau3IjugHzdnr1hQ55x6oT2pnJiM/6b276ed21e04eebd7549315f.html",
-    "total_time_taken": 2.28
+    "raw_html_file": "https://serpapi.com/searches/tC7wqzPRA9bVL0HmQdqodj8ciw3ilPybkoWm0hzzHfI/6b28cef91ea4e9f55f933991.html",
+    "total_time_taken": 1.01
   },
   "search_parameters": {
     "engine": "google_scholar_author",
@@ -52,7 +52,7 @@
       "authors": "T Pradiani",
       "publication": "Jurnal Ilmiah Bisnis dan Ekonomi Asia 11 (2), 46-53, 2017",
       "cited_by": {
-        "value": 1176,
+        "value": 1177,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12465655679619943455",
         "serpapi_link": "https://serpapi.com/search.json?cites=12465655679619943455&engine=google_scholar&hl=en",
         "cites_id": "12465655679619943455"
@@ -66,7 +66,7 @@
       "authors": "H Sidanti",
       "publication": "Jurnal Jibeka 9 (1), 44-53, 2015",
       "cited_by": {
-        "value": 535,
+        "value": 536,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3437371042940607034",
         "serpapi_link": "https://serpapi.com/search.json?cites=3437371042940607034&engine=google_scholar&hl=en",
         "cites_id": "3437371042940607034"
@@ -94,7 +94,7 @@
       "authors": "N Zuhdiyaty, D Kaluge",
       "publication": "Jurnal Ilmiah Bisnis dan Ekonomi Asia 11 (2), 27-31, 2017",
       "cited_by": {
-        "value": 270,
+        "value": 272,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16485183269252268409,9484283313629547562",
         "serpapi_link": "https://serpapi.com/search.json?cites=16485183269252268409%2C9484283313629547562&engine=google_scholar&hl=en",
         "cites_id": "16485183269252268409,9484283313629547562"
@@ -108,7 +108,7 @@
       "authors": "A Isvandiari, B Al Idris",
       "publication": "Jurnal Ilmiah Bisnis dan Ekonomi Asia 12 (1), 17-22, 2018",
       "cited_by": {
-        "value": 251,
+        "value": 252,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5813500040503885975",
         "serpapi_link": "https://serpapi.com/search.json?cites=5813500040503885975&engine=google_scholar&hl=en",
         "cites_id": "5813500040503885975"
@@ -136,7 +136,7 @@
       "authors": "J Dura",
       "publication": "Jurnal Ilmiah Bisnis dan Ekonomi Asia 10 (2), 26-32, 2016",
       "cited_by": {
-        "value": 216,
+        "value": 217,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1631343842008790911",
         "serpapi_link": "https://serpapi.com/search.json?cites=1631343842008790911&engine=google_scholar&hl=en",
         "cites_id": "1631343842008790911"
@@ -150,7 +150,7 @@
       "authors": "PR Andarsari, J Dura",
       "publication": "Jurnal Ilmiah Bisnis dan Ekonomi Asia 12 (1), 59-65, 2018",
       "cited_by": {
-        "value": 196,
+        "value": 197,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16453168640401033223",
         "serpapi_link": "https://serpapi.com/search.json?cites=16453168640401033223&engine=google_scholar&hl=en",
         "cites_id": "16453168640401033223"
@@ -192,7 +192,7 @@
       "authors": "AS Susanto",
       "publication": "Jurnal Jibeka 7 (2), 1-6, 2013",
       "cited_by": {
-        "value": 158,
+        "value": 159,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=17072231077206912035",
         "serpapi_link": "https://serpapi.com/search.json?cites=17072231077206912035&engine=google_scholar&hl=en",
         "cites_id": "17072231077206912035"
@@ -290,7 +290,7 @@
       "authors": "R Robiyanto, I Nafiah, H Harijono, K Inggarwati",
       "publication": "Jurnal Ilmiah Bisnis Dan Ekonomi Asia 14 (1), 46-57, 2020",
       "cited_by": {
-        "value": 118,
+        "value": 119,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2353733042313564197",
         "serpapi_link": "https://serpapi.com/search.json?cites=2353733042313564197&engine=google_scholar&hl=en",
         "cites_id": "2353733042313564197"
@@ -330,8 +330,8 @@
     "table": [
       {
         "citations": {
-          "all": 8496,
-          "since_2021": 6785
+          "all": 8508,
+          "since_2021": 6794
         }
       },
       {
@@ -366,15 +366,15 @@
       },
       {
         "year": 2019,
-        "citations": 436
+        "citations": 437
       },
       {
         "year": 2020,
-        "citations": 611
+        "citations": 613
       },
       {
         "year": 2021,
-        "citations": 856
+        "citations": 858
       },
       {
         "year": 2022,
@@ -382,19 +382,19 @@
       },
       {
         "year": 2023,
-        "citations": 1512
+        "citations": 1513
       },
       {
         "year": 2024,
-        "citations": 1231
+        "citations": 1233
       },
       {
         "year": 2025,
-        "citations": 1111
+        "citations": 1112
       },
       {
         "year": 2026,
-        "citations": 804
+        "citations": 806
       }
     ]
   },
