@@ -1,14 +1,14 @@
 {
   "search_metadata": {
-    "id": "6b2e1bbe85f8c61b01c31959",
+    "id": "6b2f6742c9d30d2528324f68",
     "status": "Success",
-    "json_endpoint": "https://serpapi.com/searches/UjPAcAulZ2CWkq5VSnIcE_I-Wd_ogI0yZBCEoXXCfQI/6b2e1bbe85f8c61b01c31959.json",
-    "markdown_endpoint": "https://serpapi.com/searches/UjPAcAulZ2CWkq5VSnIcE_I-Wd_ogI0yZBCEoXXCfQI/6b2e1bbe85f8c61b01c31959.md",
-    "created_at": "2026-12-25 07:31:10 UTC",
-    "processed_at": "2026-12-25 07:31:10 UTC",
+    "json_endpoint": "https://serpapi.com/searches/_snFN69R9UDQitlwxQjhxTCKC-gDyLw3qJuiA2f4uHo/6b2f6742c9d30d2528324f68.json",
+    "markdown_endpoint": "https://serpapi.com/searches/_snFN69R9UDQitlwxQjhxTCKC-gDyLw3qJuiA2f4uHo/6b2f6742c9d30d2528324f68.md",
+    "created_at": "2026-12-26 07:05:38 UTC",
+    "processed_at": "2026-12-26 07:05:38 UTC",
     "google_scholar_author_url": "https://scholar.google.com/citations?user=dRFYT7EAAAAJ&hl=en",
-    "raw_html_file": "https://serpapi.com/searches/UjPAcAulZ2CWkq5VSnIcE_I-Wd_ogI0yZBCEoXXCfQI/6b2e1bbe85f8c61b01c31959.html",
-    "total_time_taken": 3.05
+    "raw_html_file": "https://serpapi.com/searches/_snFN69R9UDQitlwxQjhxTCKC-gDyLw3qJuiA2f4uHo/6b2f6742c9d30d2528324f68.html",
+    "total_time_taken": 0.58
   },
   "search_parameters": {
     "engine": "google_scholar_author",
@@ -66,7 +66,7 @@
       "authors": "H Sidanti",
       "publication": "Jurnal Jibeka 9 (1), 44-53, 2015",
       "cited_by": {
-        "value": 536,
+        "value": 538,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3437371042940607034",
         "serpapi_link": "https://serpapi.com/search.json?cites=3437371042940607034&engine=google_scholar&hl=en",
         "cites_id": "3437371042940607034"
@@ -116,32 +116,32 @@
       "year": "2018"
     },
     {
-      "title": "Strategi Peningkatan Kinerja Perusahaan melalui Pengelolaan Sumber Daya Manusia dan Kepuasan Kerja dan Dampaknya terhadap Produktivitas Karyawan",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dRFYT7EAAAAJ&citation_for_view=dRFYT7EAAAAJ:pqnbT2bcN3wC",
-      "citation_id": "dRFYT7EAAAAJ:pqnbT2bcN3wC",
-      "authors": "D Iskandar",
-      "publication": "Jurnal Ilmiah Bisnis dan Ekonomi Asia 12 (1), 23-31, 2018",
-      "cited_by": {
-        "value": 222,
-        "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14340702042392412358",
-        "serpapi_link": "https://serpapi.com/search.json?cites=14340702042392412358&engine=google_scholar&hl=en",
-        "cites_id": "14340702042392412358"
-      },
-      "year": "2018"
-    },
-    {
       "title": "Pengaruh Akuntabilitas Pengelolaan Keuangan Alokasi Dana Desa, Kebijakan Desa, dan Kelembagaan Desa terhadap Kesejahteraan Masyarakat",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dRFYT7EAAAAJ&citation_for_view=dRFYT7EAAAAJ:9ZlFYXVOiuMC",
       "citation_id": "dRFYT7EAAAAJ:9ZlFYXVOiuMC",
       "authors": "J Dura",
       "publication": "Jurnal Ilmiah Bisnis dan Ekonomi Asia 10 (2), 26-32, 2016",
       "cited_by": {
-        "value": 221,
+        "value": 222,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1631343842008790911",
         "serpapi_link": "https://serpapi.com/search.json?cites=1631343842008790911&engine=google_scholar&hl=en",
         "cites_id": "1631343842008790911"
       },
       "year": "2016"
+    },
+    {
+      "title": "Strategi Peningkatan Kinerja Perusahaan melalui Pengelolaan Sumber Daya Manusia dan Kepuasan Kerja dan Dampaknya terhadap Produktivitas Karyawan",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dRFYT7EAAAAJ&citation_for_view=dRFYT7EAAAAJ:pqnbT2bcN3wC",
+      "citation_id": "dRFYT7EAAAAJ:pqnbT2bcN3wC",
+      "authors": "D Iskandar",
+      "publication": "Jurnal Ilmiah Bisnis dan Ekonomi Asia 12 (1), 23-31, 2018",
+      "cited_by": {
+        "value": 220,
+        "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14340702042392412358",
+        "serpapi_link": "https://serpapi.com/search.json?cites=14340702042392412358&engine=google_scholar&hl=en",
+        "cites_id": "14340702042392412358"
+      },
+      "year": "2018"
     },
     {
       "title": "Implementasi pencatatan keuangan pada usaha kecil dan menengah: Studi pada sentra industri kripik tempe sanan di kota Malang",
@@ -164,7 +164,7 @@
       "authors": "R Irawati",
       "publication": "Jurnal Ilmiah Bisnis dan Ekonomi Asia 12 (1), 74-84, 2018",
       "cited_by": {
-        "value": 186,
+        "value": 185,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16327503241928996900",
         "serpapi_link": "https://serpapi.com/search.json?cites=16327503241928996900&engine=google_scholar&hl=en",
         "cites_id": "16327503241928996900"
@@ -192,7 +192,7 @@
       "authors": "AS Susanto",
       "publication": "Jurnal Jibeka 7 (2), 1-6, 2013",
       "cited_by": {
-        "value": 159,
+        "value": 160,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=17072231077206912035",
         "serpapi_link": "https://serpapi.com/search.json?cites=17072231077206912035&engine=google_scholar&hl=en",
         "cites_id": "17072231077206912035"
@@ -330,8 +330,8 @@
     "table": [
       {
         "citations": {
-          "all": 8535,
-          "since_2021": 6816
+          "all": 8533,
+          "since_2021": 6810
         }
       },
       {
@@ -362,31 +362,31 @@
       },
       {
         "year": 2018,
-        "citations": 225
+        "citations": 224
       },
       {
         "year": 2019,
-        "citations": 441
+        "citations": 443
       },
       {
         "year": 2020,
-        "citations": 614
+        "citations": 615
       },
       {
         "year": 2021,
-        "citations": 859
+        "citations": 860
       },
       {
         "year": 2022,
-        "citations": 1244
+        "citations": 1245
       },
       {
         "year": 2023,
-        "citations": 1511
+        "citations": 1510
       },
       {
         "year": 2024,
-        "citations": 1235
+        "citations": 1232
       },
       {
         "year": 2025,
@@ -394,7 +394,7 @@
       },
       {
         "year": 2026,
-        "citations": 823
+        "citations": 819
       }
     ]
   },
