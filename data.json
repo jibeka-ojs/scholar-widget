@@ -1,14 +1,14 @@
 {
   "search_metadata": {
-    "id": "6b336861f5b6983131dffe39",
+    "id": "6b34b6bd5c50d12c88beb393",
     "status": "Success",
-    "json_endpoint": "https://serpapi.com/searches/O2aw1BeMC3DrpxrWuS1bv5ZdhLVbBCUjfohyNN6Q51Y/6b336861f5b6983131dffe39.json",
-    "markdown_endpoint": "https://serpapi.com/searches/O2aw1BeMC3DrpxrWuS1bv5ZdhLVbBCUjfohyNN6Q51Y/6b336861f5b6983131dffe39.md",
-    "created_at": "2026-12-29 07:59:29 UTC",
-    "processed_at": "2026-12-29 07:59:29 UTC",
+    "json_endpoint": "https://serpapi.com/searches/W0jo5fKaOLY3WAtnXoA2z15nMQPYSS_1wAofdINxT1E/6b34b6bd5c50d12c88beb393.json",
+    "markdown_endpoint": "https://serpapi.com/searches/W0jo5fKaOLY3WAtnXoA2z15nMQPYSS_1wAofdINxT1E/6b34b6bd5c50d12c88beb393.md",
+    "created_at": "2026-12-30 07:46:05 UTC",
+    "processed_at": "2026-12-30 07:46:05 UTC",
     "google_scholar_author_url": "https://scholar.google.com/citations?user=dRFYT7EAAAAJ&hl=en",
-    "raw_html_file": "https://serpapi.com/searches/O2aw1BeMC3DrpxrWuS1bv5ZdhLVbBCUjfohyNN6Q51Y/6b336861f5b6983131dffe39.html",
-    "total_time_taken": 0.75
+    "raw_html_file": "https://serpapi.com/searches/W0jo5fKaOLY3WAtnXoA2z15nMQPYSS_1wAofdINxT1E/6b34b6bd5c50d12c88beb393.html",
+    "total_time_taken": 0.56
   },
   "search_parameters": {
     "engine": "google_scholar_author",
@@ -164,7 +164,7 @@
       "authors": "R Irawati",
       "publication": "Jurnal Ilmiah Bisnis dan Ekonomi Asia 12 (1), 74-84, 2018",
       "cited_by": {
-        "value": 185,
+        "value": 184,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16327503241928996900",
         "serpapi_link": "https://serpapi.com/search.json?cites=16327503241928996900&engine=google_scholar&hl=en",
         "cites_id": "16327503241928996900"
@@ -262,7 +262,7 @@
       "authors": "D Sudaryanti, A Dinar",
       "publication": "Jurnal Ilmiah Bisnis Dan Ekonomi Asia 13 (2), 101-110, 2019",
       "cited_by": {
-        "value": 128,
+        "value": 129,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=17494845482582586530",
         "serpapi_link": "https://serpapi.com/search.json?cites=17494845482582586530&engine=google_scholar&hl=en",
         "cites_id": "17494845482582586530"
@@ -330,8 +330,8 @@
     "table": [
       {
         "citations": {
-          "all": 8552,
-          "since_2021": 6827
+          "all": 8555,
+          "since_2021": 6832
         }
       },
       {
@@ -358,7 +358,7 @@
       },
       {
         "year": 2017,
-        "citations": 136
+        "citations": 135
       },
       {
         "year": 2018,
@@ -370,7 +370,7 @@
       },
       {
         "year": 2020,
-        "citations": 615
+        "citations": 616
       },
       {
         "year": 2021,
@@ -378,23 +378,23 @@
       },
       {
         "year": 2022,
-        "citations": 1248
+        "citations": 1247
       },
       {
         "year": 2023,
-        "citations": 1510
+        "citations": 1509
       },
       {
         "year": 2024,
-        "citations": 1238
+        "citations": 1241
       },
       {
         "year": 2025,
-        "citations": 1116
+        "citations": 1118
       },
       {
         "year": 2026,
-        "citations": 827
+        "citations": 829
       }
     ]
   },
